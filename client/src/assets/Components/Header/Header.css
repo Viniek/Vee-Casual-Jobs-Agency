@@ -1,0 +1,35 @@
+.Header{
+box-shadow: 5px 5px 10px #888888;
+padding:2rem 4rem;
+}
+.HeaderTitle{
+    padding: 1rem 3rem;
+    display: flex;
+    justify-content: center;
+}
+.HeaderContent{
+    display:flex;
+    flex-direction: row;
+    gap:20rem;
+   
+}
+.HeaderRole{
+    /* margin:0 0 0 7rem; */
+}
+.HeaderList{
+    display:flex;
+    flex-direction: row;
+    gap:3rem;
+  }
+  .HeaderList button{
+    margin-left: 5rem;
+    padding:4px 2px;
+    background-color: rgb(240, 138, 138);
+    color:#FFFFFF;
+    border:none
+  }
+  .HeaderList a{
+    color:black;
+    text-decoration: none;
+  }
+
